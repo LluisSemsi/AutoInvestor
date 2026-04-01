@@ -1,0 +1,20 @@
+# Entorno virtual
+venv/
+
+# Variables de entorno (API keys, contraseñas)
+.env
+
+# Cache de Python
+__pycache__/
+*.pyc
+*.pyo
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
+
+# Archivos del sistema Windows
+Thumbs.db
+desktop.ini
